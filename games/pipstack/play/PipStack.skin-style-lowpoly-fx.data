@@ -1,0 +1,798 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>frames</key>
+    <dict>
+        <key>fx/fx_blob_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{4,236},{80,80}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{80,80}}</string>
+            <key>sourceSize</key>
+            <string>{80,80}</string>
+        </dict>
+        <key>fx/fx_confetti_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{280,320},{32,32}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{32,32}}</string>
+            <key>sourceSize</key>
+            <string>{32,32}</string>
+        </dict>
+        <key>fx/fx_cube_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{124,320},{48,48}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{48,48}}</string>
+            <key>sourceSize</key>
+            <string>{48,48}</string>
+        </dict>
+        <key>fx/fx_dab_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{88,236},{72,72}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{72,72}}</string>
+            <key>sourceSize</key>
+            <string>{72,72}</string>
+        </dict>
+        <key>fx/fx_disc_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{176,320},{48,48}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{48,48}}</string>
+            <key>sourceSize</key>
+            <string>{48,48}</string>
+        </dict>
+        <key>fx/fx_drop_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{436,236},{56,56}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{56,56}}</string>
+            <key>sourceSize</key>
+            <string>{56,56}</string>
+        </dict>
+        <key>fx/fx_ember_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{316,320},{32,32}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{32,32}}</string>
+            <key>sourceSize</key>
+            <string>{32,32}</string>
+        </dict>
+        <key>fx/fx_flake_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{164,236},{64,64}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{64,64}}</string>
+            <key>sourceSize</key>
+            <string>{64,64}</string>
+        </dict>
+        <key>fx/fx_glow_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{4,4},{128,128}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{128,128}}</string>
+            <key>sourceSize</key>
+            <string>{128,128}</string>
+        </dict>
+        <key>fx/fx_leaf_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{4,320},{56,56}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{56,56}}</string>
+            <key>sourceSize</key>
+            <string>{56,56}</string>
+        </dict>
+        <key>fx/fx_petal_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{228,320},{48,48}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{48,48}}</string>
+            <key>sourceSize</key>
+            <string>{48,48}</string>
+        </dict>
+        <key>fx/fx_puff_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{200,136},{96,96}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{96,96}}</string>
+            <key>sourceSize</key>
+            <string>{96,96}</string>
+        </dict>
+        <key>fx/fx_ring_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{300,136},{96,96}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{96,96}}</string>
+            <key>sourceSize</key>
+            <string>{96,96}</string>
+        </dict>
+        <key>fx/fx_scrap_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{64,320},{56,56}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{56,56}}</string>
+            <key>sourceSize</key>
+            <string>{56,56}</string>
+        </dict>
+        <key>fx/fx_shard_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{232,236},{64,64}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{64,64}}</string>
+            <key>sourceSize</key>
+            <string>{64,64}</string>
+        </dict>
+        <key>fx/fx_smoke_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{136,4},{128,128}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{128,128}}</string>
+            <key>sourceSize</key>
+            <string>{128,128}</string>
+        </dict>
+        <key>fx/fx_spark_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{300,236},{64,64}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{64,64}}</string>
+            <key>sourceSize</key>
+            <string>{64,64}</string>
+        </dict>
+        <key>fx/fx_star_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{368,236},{64,64}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{64,64}}</string>
+            <key>sourceSize</key>
+            <string>{64,64}</string>
+        </dict>
+        <key>fx/fx_streak_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{268,4},{128,128}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{128,128}}</string>
+            <key>sourceSize</key>
+            <string>{128,128}</string>
+        </dict>
+        <key>fx/fx_strip_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{400,136},{96,96}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{96,96}}</string>
+            <key>sourceSize</key>
+            <string>{96,96}</string>
+        </dict>
+        <key>fx/style_ornament_0.png</key>
+        <dict>
+            <key>frame</key>
+            <string>{{4,136},{192,96}}</string>
+            <key>offset</key>
+            <string>{0,0}</string>
+            <key>rotated</key>
+            <false/>
+            <key>sourceColorRect</key>
+            <string>{{0,0},{192,96}}</string>
+            <key>sourceSize</key>
+            <string>{192,96}</string>
+        </dict>
+    </dict>
+    <key>metadata</key>
+    <dict>
+        <key>format</key>
+        <integer>2</integer>
+        <key>realTextureFileName</key>
+        <string>atlas.png</string>
+        <key>size</key>
+        <string>{512,512}</string>
+        <key>textureFileName</key>
+        <string>atlas.png</string>
+    </dict>
+</dict>
+</plist>
+‰PNG
+
+   IHDR         ôxÔú  [µIDATxÚíÝwœÕ¹ÿñÏ£]7\°SC3Í½· iI ¡§äææ&žüB ‡tHr		¤'¹¡Ò€Ð{ï`SŒé¸Û»ë­ÒóûC³ ‹‘4#¤‘ô}¿^zy½ÒŽfÎœ™ç9gÎœiIÖéàîeËÀÌ\ÕDDD” ´~€¯u›]	‚ˆˆ(HwÀ·ˆÛjQ‚}™÷\	ˆˆ(h~À¯Ôê¯v»=âÿ•ˆˆˆ€:~+üã~«²õ_ª7`••ˆˆˆ€úý8Ýÿq·Ý+ü®b d@DD” Tøk	þIm¯Çø9ì_%""¢ BàôQ‚”îÿ¨Ûï~ç“€7üN‰€ˆˆ((ßâz	 Úq Õ$‘»þË$ê‘ÎM "þfŒHìú©à¯D@DD:2(èîO"	¨W/@”ÖMÁôg%""ÒÖ	@H«?nà/wý?‰q Õ\ÿ/Nâ&ê‘öM Ê´ú“¸Ð¬€Z/¨7@DDÚ7(
+þõJ*%•~ï~Ÿäõÿ’¿S ""- „ÜÚ%(ø5 –ëÿQRÉÀ*ï)‘$t7¹Õ5	(•Äù·Ö¤ÇŠ‚xáÿòS[„ÏEzÏÝ5.@DDZ§ D—¥D ês) îöG½°æÑÿQ{”ˆˆHê{ *ÿz'Q8‰’‡´Ø‹[øa-þ(?GíPO€ˆˆ¤;ˆükMJý®Rð¯¦ R Ü‰%ãîc€M€µ‚·¦û©XRðzxÆÌUz"Ò±	@ÌàŸTP^ ‹Ðú/Äëü•Ô­Înìì¼¶ºb.&çî/ O÷ ÷™ÙˆJYDÒ nc ªþ¼%0jÔûú”; *¾”T]O»‚€ÿ^à0`ó:~ÝJà~à:àjà%"ÒV	@Á?Êí€µÜXÍ¶Ç¨ÔïâÞþ§$ >utsà£À‡š´ËƒdàoÀ¥f¶B{FDZ6H0øW›Äé(— xŒŸ£öÔ-ø+	ˆ\7ß|ØŸt=«¸øpµzD¤¥€:ÿ8EI*õ”kù—ÞQzêü•”¬—c€£¯ ³Z`•_~üÊÌVjŠH+$ ™:% Õ$•–%	ˆÒ¢/w-¿áÁ?H rªÚ¯%¤G ß6kÁMXœüL—D$µ	@Aë?I@&ÆrÂÊ#ìz” kvð]‡Nïp÷}ƒVônm°9€¯ç«wGDR• „týGM2D¿°R	Yf¥åG)ƒ(#øs!?çªþ•–5éÈ$ÀÝ§ß>ìÿvrp¼™½¨S—ˆ4=(qÝ¿– îs
+†ø½ ¥ÊÂË$•‚o.$ˆô°Ÿ(=Îç:)	p÷÷ç ë¶ñf.>`f7éô%"iH 2U&qºêKý}&¤õ_.Hº \ë?W”Tü£& aŸÉuBàîãŸîãv8ÖÌ.Ö)LDªUÓL€í[)x×rí?ò²É@œÁ€å‚© )À™àßÂY G_£‰@qæTžù/J’Öƒaí>S »Ï .vì ãvðgwï3³ê4&"íˆÑõŸ©¡ 8`g*¼ªí€Ê— jiý‡½*µú£ö äèÐKîþfàŸÀúzü.v2³y:•‰H£€LÄ€žD‰ø²*{ˆÐP)GþQ.TüÃ~ßv—ÜýíAËr‡Ã7oÑÝ"Ò ¨õ%	¨5î]1€$ÆÄ½þ5ÈÆHjmýçÚ­ÀÝß\A¾+\àƒfv‘ŠAD• d”þ8I@Ô;ŠË#Î q[ÿÙŸëüÛ¥ÀÝ÷þLÒáûšGíÔ "uM Ê´þë‘ü®	@œq Q{ *µþ£výgKü[×àß½ î¾p#0E‡î¼ÃÌ®V1ˆHTÕÜe&¾$î(úõè(—Tº SXÃFý—ú¾R	G.brVrÄ‰ÿ‡½×ŠÁMàÿ’Ž'ÿˆa‘ä€ õO™ÀO…¤ \@„à_KPüsØz—
+¸ÅI@®(	(¼ý¯šà_œx‰ÏU
+þ^ôoxÏÝ­Õz‚‡ù\
+ÌÐ![Òaî>ÁÌúU"Rï€¨­ÿ¸I@¦(È—ºPí¥€8w”ký{ŒàåŽƒÑïÊÖü£ô´bÀÀ~:\ËšìÜ ¢‘D€“þÄIˆ”jÝ×’”ê Bp.u@áµõ¸]ÿ•z
+¿£\ð/×Ò¯ü[jr `ÄÿI:T#ÙW	€ˆÔ« –$ ÊÿKµþ“Pk@ÜÖ?e¾£ÔS½Bðúÿ–îp÷µóHø±Õmž ˆˆ$ž DüT™”
+Þ]D»$PÍ€@ˆ?°š•‚¹‘þq‚=ƒ¿µHp.íý`Ÿ¤íåî]f–UQˆH"	@Áà¿R-Ú(ƒ£vÿ—JJõ$Õ ¥çý§õµÕ_üª¶¥OQÃÏièî‡ Ð!ËD`#@S‹HÓz â&Q§ù“tþÄÀrã (œ!|ôáò²1ƒÔç Äþ-ßàî“_èð¬ÊæJ D$‘ dð_­	Añÿ31_Å—Ê% QŸ•†Ýûo¿ƒxc¢¾²TßÍð_»t‘âÁ€§ êð¬:¸FÅ "è æÏQï[Ko@¥$`ôÿ”iµ·ÂÃZÿ…ÁŸ2Ë©&ð{Á÷„u¨ÐÍ_ð[¡ÀÝ7NÔ¡YµÍT"’d5àÇíÊµô”›,ÈÊ$•€â‡ýXQ"P*øWÛê/L0Âzªmõ'iLÎ@ù©…zND$± N÷Ü„ ì}-½å’ é!¨&¿ß‰6Ã_5­þLÄ^€ŠÝüÞOMàî»‡ë°¬É*©9¨0ú¿š„ ø³a­ÿZzâÜ1PêAa»ða?YVôW®õ_K«¿ø2CÔV}Ô€ŸÆ»N×!Y³i*Iº JðÓPjŽþZzJ]è
+I21€\Aë|4øgË´þ«mõ~+êˆÛåwihýï¼]‡¤z D$=	@-Á¿TöàåìE™ ¸Õß’ tÕ˜ dC¶a¤ÄßUJÂZý•fŒz]?êïÒâ›:Õ "éI ÊÝÎ–Do@¦LB¥7ÀÊ$£Á¿»DÐ3È>ñÏ¨‘Ào¼¦µÕo”lXK«Ÿ´%î¾ðVŽ‰¯"‘š€¢Gÿ&”ú¥R½Ò#ÐUü»cö„µþ+Mö6Ã_Xð/ÕÅ_.ð—ë¨9à§`À7t(&f¬Š@D’è¨&èñóåå/Tº{ 8	¨t) J-Óú3š¿T”)†©Ü£¶ðÓÔú3ðnŠ‰É¸{·™¨(D¤– ½ ãUªg Céi~»J¼Š{Ê]ëþ/þžrßB‚qw¥–~©—“lw³“€¯£§ýÕ£@	€ˆÔÜD/@¥K Õ&ÅIA©‘ÿå’€r½¸ûŸ­þ.Êw÷WøÃ¦S®%à§¡õ¿%ºï¿™ÇµˆèD¹õç½R	ÕÐ3PîUH
+ƒá%(	@–huñÆ‡Åéâ·ˆeTMP¯ö½zúZPf’¬œŠ@D’h)Tì‰Ø3P.èÅé¨t«`qð/NJ% ÙÛP89PØ÷æb¶ô£–KÜ žÆÀ»o«CPD$½	@”D šd!nà+—”»+ ¬W Ô¥€Â Çª·ßQô^WÑ¿aãrUnS”rª%¨§a€Ï ctÖEVEP÷v5`RðšVðó$`õàø_=øø˜à÷¿MsB…Å/þ]§£ÿ.zÅÀ’ÑSúDOi³ šV¿UhùGù]ÜÄ êTÁÝ%z(Óú÷ _jfÁZ·£Üï¼Ê–~*& 
+Nž'èð«_«*ÖÁIÀšÀt`­àçÂWa0ŸRðÿÉ>%›âK€ÀsÀüàõlðïSföªö¸DN JÌTÏ@Ü™«½<P.!ÐU” ?¯TwÜ|QžJ¿K¼¥ßà¹ ŽN²R5ÀÝÇ|]``^äGÿm—'NZÁvn]¢|^^÷¯'Õs ÕÜX¯Ï&ñÌ¸É@q)8÷TôkÝ®ZÊ×ëðÙ¤|F‡žDì€õ€õþò»µÑ`ÒrÖÞ¼F-t÷€k«Ìì%“€$‚{?nbPí­…aI ¼~µ0øWû=µz«ó¾hxÀÝ÷ ¶Ñ¡WW©àîÓ‚–úÚÁ{Ý¢ß­´Úu;cýLŽ^9w¿øp™½¢âQPoVç÷ã$™‚$€¢^€¨>ÛÚ
+>¢Ã®þq¶ÁA}bÐ_'x­˜õ‚À>Ø ðã´{R'ì¼Îp÷Ë€›Ùí*šößñ"
+ã©$Ú+ùn¯ð³¤×èÝOÚWêhêIªÖ÷‹OHå^£#þGe‚J¯4mkÚLÕaWßx£w™YðTðª”®ô¬]ÐkPêr€nmŒ,p7ðä/,P‘((@ItC{…ßE}ßcøRA¿øV¿\Á¿Ù‚D WÃ÷TZ÷ZÊ£ÕZ‰ïÓ!×“yj™Ùrò÷³?!Y¨4pôçÐx¸ 7’ø7]÷WPkàûÙj}¹ßÅ	úaÁßyãm€ÅI@Üd Öíª6`×ë³Õgù[µÞ®C®³€˜ÉB?ðLð*W·ºÈ3íA½-n­¢Ÿ§üµª/“¿õïàu¿™=¥CEºKxc.€(¿8¸Æ	ˆ^æwÕýâGûÂªî)ü¶B"·g ÊvEM<â¾‰z²­w"°êþo„Ž{€™eW‚×CÒ	¬:7ÀZÿÙoJPggù›J~2 ´ô8dÉÏ
+¸U' ýùi3[¨ÃBªé(ÌËþRŸ‰Ô‰ðË}&W&èg(=»_©©€³ä­Z˜dË|ORÛQéwåªøL½½K‡›z RÖ»ð|ðŠÌhMV/J¦+œ1pjÁùeZÈ"—%oC@_È¿+x}àÅÁ%‘º' q[úå’‚¨-û(AÔCpXÐþ£Ë«ô0 rI@¶Äwç"öDÙn¯"Ø'Ò3 =t¸)h£b  ©4¤€jZú•þ>Nà«Ô½Ÿ‰Ðò7Âoy›è'¬7¡0	(L¢ôÄ¹› J¹DäI%5s÷°7% "Ò	@Ü %)ˆÛ²/ð‹¦¨Å^ØÚ/5iOñ¿å€âKÅI@qo@XðÏÕ˜—_’Á¾Þ‰Àæ¼þ44©¯œŠ@D’êˆÔã¼Wí-{™
+­«ü-äDÙÅ§ù…ð9re‚©ñåzª½µ0JÐ¯ö½zÙ^‡ZÃô«D$‰ ©€_ü8ÚZ¿ôNçë‚á2
+é[)È•	úÅ¯JãjMJñZ‚zz“µ†éSˆHR= µ¶þK}>n®(ÐÿÂÿgCZý¥¾+j–”Pj@`ñûq.Ä	âiêXC‡ZÃ¬TˆHM	@‰¹ jmýCõ]üa¿8ø¯²	!ëWÜüK}>1	(wW@¥ñQzHº s ˜5õ ˆHkõ $ðoÿ3â_ÛÏþt¾Ñßs©Öa/CÔ Ü¥€‘Ÿ)•”º,P)€ÚglF/€®K7NŠ@D’H jø¥¦Ù-ÕíoTîî/|eCa ¡|×5	@©³e>åVÁå/”êˆü›5!Ðó:ÔFr‘Ä€Z~q«¿ðçJ]ü™2¿Ô«\+7¬ë?Nv) 8ðW
+ø¹*{rT~ÄjRÏ¨‡‡t¨5Œ¦}‘Ú€‚q Õ|«D”
+üžPð/zÅ#ÿ3Tž' Üe /‘ Tš*8No@Xð¯Ô+ø7èÑ±-ÓµuÈ)‘tÈDì¨%à”û¹Üírq^a­ò°A{#Àp¯°‘ÿ•¦®¶7 ø@5= M¿`f9à|n¡K "’XP)	ˆð‹.ÕúøKÿr#õGb&#%–Qi2 Z.	–G5eg¼@#üÝ¢ÖóT"’d§UYéçJ½ q[ý¥‚ØÌ}å~{e#.#GùAµô”
+ðqË¿Ò\õîxø¹º{\E "‘ÎË‘"~@ØÀ¹Z~.üWŒW&äçÂ3ÿ7ÂGü>ú×(ÿ\ƒâq¥.]d©î²D”™s”¾5°ÚŸsºþ_Xº›€=uèÕÅb3[KÅ "QT{ 5þ\üÿ¨þ*%.a÷ûßþg!ßW¼\/³Ìâ»âŒMˆÛPªÇ„~n|¶i6âîGw ëéðKÜc*I4¨p7@ØÏq‚aë:Êÿ¨Á¿ÜÃVÔ¶ÜROâË%”TJ¼LÐ¯à©ôs£[ÿué9wp0U‡`¢PˆH³{ ˆü­BP.ðG}”paòÖú/—T$Õø+MDÌ$ Õ= IÀýî¾ðo`†‰ùŠ@D"Ÿ‹#Gÿ|@µ×øãü?ìZ©ëýÅ×ýÃ^¥Ö‘
+I@©À™£öKåf)Í?îÿCnV@QÚ¸ØB‡bÍ²Àt3[ª¢‘D{ ‚Ë •Zþ¥Zúa×Ö-¤%šiõWJRâ´þ“ìˆ“ TšA°øÿQºÿ¡Ê1iþAzÖÝ÷.öÑáX“{üE$ŽLerŸrï•ªPÝ}þ¥^#¬z›_Ø\ •nŒò·qÖ©Ò<åÊÆc”s¹}•ž.(³W€€ïòÆ;ItW©D$Öù7vôw/×_©‹¿ÔïÊ](¾,PM×©ï„øƒ Kõ Ô2 J·œG—|Â`0+_*¹ûÛ?¢)ƒãÊ3Ìl¾ŠBD¢ê®âoÊuóWêâ·2­Ð°Ëå>wà_&Fð’T3 Ü¥ øŠÒ£R©g Ù¨ÙÕî¾ðcà8žÑ[ÿ
+þ"R÷€ ¥–dË?Ê{õhý‡ÿRó ”K8jíÈEXv"=i¹ö±Ž½ø0C‡iÅ„|O3»SE!"J ü?7ø—KP ºA€•zªI*µøKZ)êÙjÀ×€/«épõg3;VÅ "I JôÄ¹¾7°?nëß"–A”¹âöDþÕ$ ¡I@«ÿ¢ºö&òƒ­¥Î¶¡—ÌLO ‘†' Q‚yÁt=«þ•z ÂÊ"êCŒªM*%Iöx+' unàÛÀ;tè2¼ÍÌnVQˆHC€$ nð“ ¡7À(=ùOÜ; ÂZÿqzÊ%Qn‡Œ“ TLÚ!øÕ»=€“wuhÀJàýföoÂD¤)	@APMð¤£\¨¶õ÷@µ½ qGöÇI J&íü‹êÞÀ×Ã;(˜|HƒþD$-	@-×õ«	þ„,£ÒÀ¿¨w þ¸= a½ Q=5& mÛõ¡îœ
+ÒÆ›9œœjf+tê‘¦' %’€Z€J­~Jü?Jë¿= •zˆÙÚ¯´üÈ	@'ÿ“€£€qm²Y9òS%ŸnfzÜ¯ˆ¤+(Jâì‹û"B0{i!¬<<$	ˆÛPîï*-§–W®ƒQ]\ø$ðZwg€ó?˜Ù³:U‰Hj€àÄ›†àµª§ß”$ ÍÓý680`oàÃÀû€5S¾ÊO¤ï_›;9‰‘ÖK ÒüKýç "ÿ(IBÃ“ ŽÐºÙ$ï&÷ÀÖ4wàà0ð8p?pp­™½ =%"-™ Ô)	 âÿ£üõçÂ@åç¨É@Ý“ ÿÈõtzììlW§‚EÀ<ò]úÏ sGÍlH{BDÚ&H8	ˆü£þj¶Ý#$¥ZüIük®·ë3€õÉ?™p0)x­w€^`1° ô…¯ÀB3ëSÉŠHÇ$ 	%mµ­ÿ¨eà~—Ä¥€š“ ‰£»^63w¯*&9á#ôUGéÿ\î_B~.à£$õHªJüED$5	@•I€—h‘Gþqþ.NH”îÿr¿nI€‚¿ˆˆ¤.ˆ™TüÃ>õoª	žÕôÔ%	Pð‘ªãs£¾¨Â˜ ˆ6aO£¯ÿ—K’¼;	Pð‘–H J$}¶¾joý³„·¹Ôå€Zo	,×âGÁ_DD’ÔÝÈ/+ºà”Ÿ¯Ò{^!˜‡„ø×ÿ+þ(½Qz"%
+þ""Òr= zqëŸÅ,ðû†Ü¨À/""m‘ „$Iÿ$'ŠÓx à/""m• $µÿ°@çú­•öaA>V à/""m™ Dè¨¦ ™= µ´þÕê‘ÎJ JôTüã\ÿOú6ÀJÁ?R à/""• ÄLªI’ØæºPà‘ŽN ŠjŸú—Äõÿ¨= aA>Jàu÷‹ˆˆ€Ø=QZýV‡íõ?—LøEDD	@üD Ú$ ÚmOl€¿ˆˆ(¨_2¶}£,<F2P1ø+è‹ˆˆ€ú$¥’€¸‰@œ^€Šã øEDD	@ó‚¸­ÿ¸½ 
+ø""¢ Å	AÛ¼J€WÀ% í‘   /""""""""""""""""""""""""""""""""""""""""""""""50ˆHíÜ}S`0Ø
+ØX˜L&‘˜X°4øw107x=<jfÏª4E	€ˆHzþÀAÀÀÀF	-z>p}ðºÖÌ^Ri‹ˆˆ47èOp÷#ÜýJwñúËºû-îþIwŸ¬= ""ÒØÀ?ÓÝçî}Þ<}Á:l¥="""¥V·»O^Ý*‘ªËñÍîþ‡µöãô
+\éî»jI-4@¤µ”Û¿½¯>[­è£+9Áëvà?Àcfæ*ÅÐr]øpTšW¸ ø’™½¢½&"Òj#w?ÍÝŸª¡%ùd°ŒU¢¯•k&¸Þ¾Ì[Ç2w?ÉÝ»´EDÚ7@m\J0€ºûoÝ}F‡—íw¿Ë[×Á­ˆ""ÒFÁi¼»Ïv÷þ:~w?ÕÝÇw`ùæîK¼õ-w÷êˆià´•»?ÐÀ ò¨»oÓ!eÛíîg{{É¹ûYº$ •h HºÔ{?“ŸE®‘z£Ììª6.Û	À…À¡	.vpð(¯º\Æë3ÿy°/§ÓÈÚœI~ ç¾ÀÚ	®ËeÀÑf6 #ID¤µÔGÜ}¸‰-Éawÿp›–íTw¿)¡rºËÝ?ïîÛweT»NæîÛ¹ûÜýž„Öíw_]G“ˆHë¨#ƒû½ÓÐ||ÿû¸Ö~†»o]ÇõœåîgºûŠ×õ>%""­ Fæ§Å »ïß&e;¡Æ–ÿbw?ÅÝ§6p§ƒ3×Ø0^G—HOL¸…Ï9éJø¨küÑ£¶Q‰tlð_ÛÝ_JáÀ²WÜ}Ý/Û.w¿¤†ž?¸ûô&®ÿ4wÿI=CWhVH)¤A€Í>)ÍûÜT†ýk8ŸÆ1´ `óß3ÆN¶­.\¤Rê¨àÀÁ)]½«Ìì=-\¶?>SÅŸ>	|ØÌnOÉvìœlVÅŸÿ¯™}AGš(hêA<;ÃÜ¥Çg ë¼öF>µìtþ™}ð¢¬J­íƒÿÀ_S¾šï7³ËZ°l.ªâO/N0³e)ÛžÉÀ¯€#ãþ)ðVÜ‡¢ =NôO~vr™³€Þðæª	À¨Ç1û¼m{Á¿UzmüÇOiŸ–÷Y`K3n¡²Ý¸ˆ3.|ÁÌ~’òmûp&‰ñgKÌìYyJ ¤qÿMäº¾~lÉ²O F—pž9ÉÞ|Á3*Í¶K >´èZÁ	fö»)×.ò?Šóä¼!ò]þi‘m<8ãÏî ö13õ,*º /}r5zVû
+øW€	åO="œœìŒÿ›ù»•n['?)L+xÜÌfµHÙžœ3øffÿl±:tpyÌ$àÌì\J ¤.%Æœ“ÇìLð£~D\8/}“í¶üÙìœJ»¥€½€[[lµw7³»R^®ë‰ÕÔ¨|ÄÌþÐ¢õèHò³FF½°˜if/ë(ìLAÆÇOÜ™¹'ÝŒñ×ÈÁ?^ê¶>æ¿ä‘9wúÃGî¥oiG·à:ÓëøãÁò×üÿÐª•(¸dñå2ø¾?õ HRÿ±Ï­G³Á?^U‚µ ¸åb~1d¿dÛ^ôœöBËµÜæ [¶Øj§ú2€»ï Üã÷W3ûP›Ô§?ÇH*ØÁÌÒ‘¨@ª=è™=–î%ÿÙéAf]ê€ÑÝ¹8“Ic¿o›ž§€´ÆÉzà…]ýõÓÚ}ìîˆøñ§€ÍlE›Ô©ÉÀ=1’Ê¿˜ÙQ:;.$qÀÍýÜû³ôqÌÎª)øãý˜õ×ð÷«ŸFïà£þðÑï×ži	Û·ðº¿9¥p&ð¾ˆÏÇ·Kð0³àãAë>Š#Ü}KŠJ $Î‰fÎgfúœ“þ‰û%ÀŒš–ë¿›á…‹èš4–ÌØ'c¼af€_âu½?ò¡íµ§Rm+­{â¾ãÜö»´Ìð—pp3u<CðŠJ $Žlÿ÷ðÜZµeÃs^ô #+vÅ}C°.2ã· {Ò tÕt¿ÿÊ•S_xqÑ)ÚQ©¶a¯ûF)lýO>ñã‹¯µqÝú
+°,âgt÷I:• Hä³Mv=²=»àýwãÄ|çKYzÃK6Ç³!­ôÌº'Î {ÂÈ,Ž³ä‘lö¥—^YtëÂÅËvÈfsoÒŽJµV>éNNá:¬ñ³g™Ùâv­Xf¶ 8;âÇ'ºl¨@â÷íJvùzdo*MÎ3ÌHÏM/è&7´ùî·2Æ¬M÷Ä5ÈŒŸ6X¡õÓ·pÑ²_|iáÃÃ#{kÇ´„ÕZxÝ'¦pŽ‹ø¹À9P¿~áœ·ìD	€Gj|`?FzVâÙ›7N±™ë¿¡Wç“[¹g° ™±Ó=1C¦{nXìïé[yûó/¾º|eÿÀþ€žûÝ‚Áj3Zx6s÷7¥¨<7 ö‹øñ_™ÙÒv¯cf¶„èSLèîëéÈT UË­C¶w_Fúæ‚çï­Í?ËÐ¢»Y±°y»k™Õ¶¤{bÖõÀààÐcÏ¿´à‘%KVìéÎú*ÿÔ}s÷÷ºû­äg©Û³…7gàiwÿ¾»§¡7à­1ÎiçwPµ‹úÜ†p ŽR% R³‘­Y±ÙågdÉÝ5¹ewM¦kÂ†}+þóÊ‚%[ç²¹íTÞ-üwî® ÚeöÆ±äGÝ?l_3ñsw›Ù#RïÌì1àþ„ËP” H¥cÜÈ$â= #B'ÃŒôZ.—íF“9µBàïv÷*Ý.mº™›7»ûÇZ ¸°«á?wŽØÎÑ­"h¥H2¹p=û§…‚ÿšäŸÒ¶OlîXà7î¾†™ý°Áå¼)ÑoK¼¦«bÔmÞÄÝ76³ù:z• H*¢H6ü#*‹Ö
+þ W³:h³8ÃÝ—™Ùoø½ÛDüÜàÑ¬Žé>;˜_cÝ?“ü¬¨=ÀJ üœ£?¯{ÏÌ4…¹ 	#È‚Ö6/ 4#ø¯ÑÁ¿0	ø¹»?af·4è;£ÎJx“™uÜÑdfîî7í^ÿ™À?küÊí·UqÜ  Kþ?Ç}oY'îs% …ë·_™Ìà˜sXôÊxrÙOÚìó–¥z…sCëOÍê|ìŠ+&XîœçV,ß=ìŸ¼á£]¦Ã§äI¬¸¬Cƒá¹åBwßÎÌQW¢& vð>y4bÄsjéA¬—ð1©¤¢S ÿéÉ»0ÀÀ dºvõoâûÆ¯oKßÊŽÝýÙÔ¬Ò‘W\±Ë€å^+¿á1¶ë~üÝ17÷±Û0§ý~ôvö&àÛÀgð][DüÜœÞQ·=‰g<¤m’ŠNK Ü1ÎýÆ‰¸ŸA~€Ò¨MÈånôo~ü;ø›N·Ù³Ó3ª.Û—¦´£ÿvù‰Xn•ò3Ø$g™÷ùãï¿sËÓóO'Må×üÖÿNèÁ*…>åîç˜Ùãuþž5#~nnï‹¹	—e9Ïv@y&TŒ¸{ùñ…c#ú‚ÿ“t‚Ð¶·úÏg¯Í¹'_~¶Jð=ù1?ÌóWûìi"Ç]zéÚG_yùUg%Oåg§í³ù&Wï}áoU~¯;‡ŠÓ;w”.óÀ¨3k.êà}uÛ“xÆƒî"¨®A>ØØšü-Ão­Gï@[& ~î7ÞJnøà?ˆŒ=àß<á]ªyG_~ù[³Ý¹ül¤ë}ÿx^Ç—Ÿ»L~v<YÕ‘î¾V¿#jÐêéàýÐ“pY*Hß¾ëÜÀgÏîös¾1÷¯kf:Æ•~úÇ~âgv\§Ö°·\}÷ÑW\6›LÌò3¦»qå>:ï'Ÿ}ö¸>H¿¬óT¨±ÀuþŽ¨OUìUiHð"0¬ª¯ 1Áÿç_Û„éÃ7ƒŸVåvØ‰,ï¿ÍgbËN«]G^vÙ&ë÷,¿£†òãÄž5¦Ü¶Ïùçw\ù¹û&À[tž*éAç0³,ð‚J"1+” ”:ùžóõãÉu=LÝ¯î;‘ñü['œÔ)5ëè+/?>ÓÅÃàIt_ïD—?°ÏÏ?©ÃÐ£Ð´Ìåìçîõµe?©ƒ÷A£/“è2@Ê{ Zú. ?{öº†ÏŽ‰ðñaú–ßÆøÕf0¸r]¼Üüü>ç,ÿÖÇw%Ûÿi›ýçj³/Ïæ²½]Æ0I? †úGzÉOTUà9æÿ˜âÃCçâ^±ü†—¬¼mòØ±3z‡†ÖõòÛ3ó³öýãy»Y÷§ï<öØp€¾Uç¨²¦ÜôLOkD‚K” (PÐÂ= þÓ“w¡køÞHÁ?—}‘‹ž`xhÆŒÛÕ¦déêz1BoÀ1dÆ?äßþDì'·¹ûãË—-zdÉ¢…ïZ²dé‹ÙlîîÄ"6wßcs_?ÿååïZ´lø‰á‘ÜÃq—qäWìâ#ƒ÷b•ƒÿH.÷â«½½OŒd÷×Ý½áÔñã³Ý]™ŠåçÆ1cÈ>´ß·W;™AËvO£*ÚªŽËŽz‚œÞÁå¿VÂeYÉ³ªòêHød[òÞþpƒýw0Ð»5Î¯§=]ãYmòúÌep ÒõêãÍ`¯öõ®˜»²ùÞäò	V6›ÝdÉ’%›Œ7î¾)“'MÁlóª¶=çÏ>ÿò²—,îÝ³ øl½¬gÄ»2Ü>uR÷Æ™®Ìú
+0ôÞþRz‡ïX14¼5økå×•ÉŒ_}ÜøõWÏí®P~¾qÌ°	0Aç¨ŠÖ¬ã²£Þâ¶%pO‡–ÿ–	—e%Wï)œô>L	^SÕ~§cG	@„ øóÙksîðyàWìôvï¥oÙýŒŒì["Pc'lI¦{1ý½£•´t9™Ÿ†=·¯ÏþØq6ûw/…|fhxhèŽåËìè9B¿sppp§EƒCÃ'­vÓ„	ã·[=bÒÓ·lùÊ{æ½°x\ŽMÂ6&›cÏÅ+FúÆÉÜ8yb÷îfŒ/þÐq—^ºvöÊËÏÃ8¸b§IÎ{¬¼$—Ý›8fÌ–ãº2‹—\…ò³ÓöÞbÓ}¹ð·ÇÝzÔ	/µÙÁ¹¹ÎO‘Ôóúû“D„¹e—ÿÌˆŸKd²$3»¸?Ú9Î'¿~ô5>H¦Åøý´6Þwu¹ŒÚ2	€ŸýÙq®<1Ý{U¼ä=2ô8}+&à¾oå³&“¦dèŸÏÈðÆå>šÍ±ó’žžß<ùÙƒß·ÅOÿ9øúïGî^¾dÑºÙìHÅé_ÓÛÛ·ßÊþþ¥S&O¾iÌ˜1{Szâ˜\ÿÀðísŸY¸åðHvÿÅ4qp8·ÿÐ²¡—&Nèš7a|×Þ£o|öÙãV’=o,Ý{UÊ†³ÙÇ¬œàNÅòëÎt­¹Æ„L¶whhþP6[¶ürÙìÎËz~³ùÙg¿ï©Ol£ƒsªb{$õ¼-ì‰ˆŸÛ¶ƒË?ê>]²™õ“Ÿ·¦ÆAH"Qm2¡€4±:èßúøêÀ$ÆŒ{˜	—Ò=fkV½¦çô÷ÞÌ`ÿD¹<ðÚÂ»º˜0ic†ç3°rC
+ÆFds¾ti_ßcKûVŽÉ¾gÊ6¿ÎÏŽ<ßÓ³<38Ø¿kÜíÉesÓ–-[¾_WW÷3«O¼´+Óµó*gÊ‘ÜƒOÏ_4¾·opïØ¬ßÛŸ]¿o ûÀ”Ic_øç‰'îó§óWŸ4¾»ûá)cÇ/×ÙÚ°UÊoùÀàÍ½#C{XŒòË˜uM7vã‘‘ù}CÃzAùy6·teßŠÇúWôŒõ üž:ev;€‰ŠíÍkÅÄlµîëîÖiO‡swƒÊ	}Ìd*}q"=‰Ä@’s¢è f—à¾ÃƒÛ1<0ÂØñ÷3~µ,³½Ë–ã¹êÂ2fÜÆtu/îéY¼´gùËú&ä²Û¯aÏpéèÏK/8%ç¹ÿ­e“²Ù‘K/eÜø	wO™<q]‡î—^YöÌËzö¢ÆÛÊÜYÚÓ;òÍ‚ÌàŒ½FF¶éldBw÷ýSÆëc¬·peÿò¬û~Õ}©1¾{ÌÆ]™®å=+û÷,]öÂ@_Ïä\.·jùÙëå×F‘(ž«ã²‰ø¹µƒ^€‡;¬ì·'ú ÀÇ:½¢&‘HID5½…¿_3hÌ*`¤ëRºF~X»Ø‘¡0{³]j‰–dG ;¼úËK—<ßÛ?šHtg».ýy­®~8øÕëÞú~ƒ3UGþ]ô?÷r?9÷½k,©g¾¼Û1·®l»»s—Žd­ ü¼»dxÇþÞaîÊdª.¿œ;#ÙÃž]}Ùâ…Ïö­-?ó×Ë¯tòô²1:¦ê×µlfÏºû|ò·VòÖL ÞñsóÌì9U×D“ˆ¥5&“€¡z¬cKÝh³ñ,p_‰RÚçÕx%›ƒá!ìƒþê‡‘‘½ý³ÂÛ¸Ü3ó7WÎ+þý:^{éô)Kgbö9jèæt÷	¹|ÖX­>°oöÙ¦8øÜpÔGK–Ÿç¯Æ*¿œ;ƒÙ,½CC¬dåÈ0C#¹ƒ}+g•ø“{æœrÊ¼6<ÖŸ×é®¢ÇÍlY¿ãúˆŸ;ºË?ê6_§ªšºD¢×Ì” ¡ê’2ÛR¹…‘Ëæƒþ@ô÷Âð d³¯GÐ¡Á'J•K.)¹“v¹wxí®ù‰uwÍtøUþã+Ç/²¬ÍÚõ˜[fðÑÊ4ÃJ–_Î­bùeÝ¡'úýÃÃŒä^ßÔáÒåWæ»[ÝÜ …+¥ý§ß5ØÅÝ;f0 »ÏvH¸¥´`Ð}q™}å™®úòA?—}{ñŠÞ’·³uwå*v_Oßïß/¯sàµÿedvnm@Üã™Ü>»sÛw9þ–Š]w]æ—ÉŽ*–_Ïà ##dsáùMßò¥%Ë¯M»ÿ1³>tÝ´’ÿkÀw\#ñþp•ý	?—mP¢&J ª<ÙžòË')}ýîÍÔ0‰…ãKúV„¶šùóE¾†9ýÀ«ï~ÀµûâöA«Ï”˜/9ö_»<yëî»uûmQÿè¦c>Z²ürîoöËo ¿¿TËê¡9§œ2§%u–ö$p[ÝÏf/7Düø¹û´v/xw_øDÔ:lf¯¨º*H»R]É]àW»ÐÁáGïŽ»ûÚ_û k.î?Ëo’R«!ÇÎ`ænÇÜò+›]Å¥³2åGÕå728ô(^~mÜý?êrNJ:³·Ýý1âç&Ÿí€²ÿÑŸðGUU% -°Ö^:˜¸U=ˆnÉŠ«•Œ™ŒTÀÖïU+×9èÚÙ]6²¥å²ªN†Ž_•ËvÍÜí˜[NÚç„[«yžË–Nf¼†i9û–/+Y~Ý¹L»' 7 ‡Ÿ„y
+8¿Áƒ¾¨ÁÑÝ×j×‚w÷u€#~¼Úò]i·ÀNþí#x‰É*<·=ø²*»|EÿÀv%Þ›»Í¯ÿýh­ë½æ7¼0ýÀk7ì àèG²=ž!÷ÎÝŽ¹í=»SÍ£èo;þøG(1ÙG.—Û¨ªüúV–,¿ÇN=õÑv>Ì,üT§”78©^#˜Kì‡¢7˜ü ËþLòsîGñ—`,‹(h‰3n©ec€ØÁf`xè÷R³ßÙÅI®úô¯¹qúMûììùHån½[âØçæ]o»¹ýß‰”.?÷Øå7<4øˆ»-Ñ«pq‡O¿ ê´òš_™Ù?šð½g}0àG½öy7ÒØúß86âÇ³A™‰€–©á¥»”s{‚£¥+zÇ”––x÷µÍž[çÀkÿ0ÆFfâü€Ug“ÿ•Ù˜­v;æ–Ÿ|ðƒe/>+}M>ëñ'ˆZ¹¢§dùuYÛ_ÿm}ö_×iÈ?qï¤&í‡9DsbÀùî¾z»¼»OÎ#úL¢ÿgfOªÊvkéŠþí?‡Î¾7€eF°hOs¼oÎó/er¹ÐIxžõ«Ì°:ßç½ðº¶rº~<ÿå~Èñ…]»µî#æ÷ùÓyO>{á@w&3BÔ§·¹÷½2~Æs¹Ðò›sòìXgÜ'ïîòãöMÁê'ß"ÙyÉ+y
+ØÇÌ^mâ~Øžü“è¢žã.2³¶I¼xÔÛ›Y§ÍŒ(´ÚTÀo¬º—_9 æ=ñÂ›yô3|.ØŸ–e~±5`’—é^?xWƒK0´üÈåæ½<ÿ¹Íˆ^€cŸkáO»¸S‚ÐúÌ¹ûÑAðiö ³“ÍìLw¿7Ø×SðïlfðöÃƒî~pLÄ?9ÂÝ¿`f?nñàÿåÁà|ÿÎ•iéµ÷\X7_ßÓ¯._úz~¨1`“	™ÓÝ²íÛ}Ë„^Úè[òÊËã)q=¿TùeœÐòËÐÝÿEÁçàšû €ësðàé:çß€½Í,-S#‘xZèî-;APx~?ÆŸ,¾ª0¨ 5ò»;(š‡}ÁÒž††G6­bi?¸j/ný›ÞÙ®;ÿ¶£ŽCùõ-Yú@v(~ù¹ÙF`ýúÅÇOž}g'Xfvùù×‡›ðõÿ >Zxï½™ÝìüŽä{´V¿§þ°Ì÷g¼
+œçO€_»û!-üßEþºœsú×ÍlÂ €=Éâ˜]1úÿ¡ááÛõöÔ0¢×öÁ^Ÿ¾×Ü/µvžãÝÌÍx­ü²##·¯\±¢–Ñû`vëëI—vR÷H ºxÑïKOÂŸƒ@<²>ËÍì`’™ó}ø%0ÓÌ~ÖÀÉ~â8¸+ÆçÇ —»û1­RÏÜýXò—xÆÄÉÿÉ?³D” ´°àn ÇŸæÕE5?àÃsì <NÛw_{.¸›"çÏ/}éåÚâåg™K:ý 3³{Pÿg_Ž3³á
+ët›™ìð%1¿kNÐ²žafŸ2³—S\þYàHâ]
+üÑÝ¿ÔÁÿËÀbÿ%ÀÑÁÜÒÁº[~¶Z~3sVéù…K–çÜ7L Wa"Îs˜¿üÊý·¶{XoÜÄ›_ZùÒ²—{.·a‹œöøËëån}BÇföˆ»ïÌ&kÜ˜„¿ânà¿ÍìÞ˜ëup—»ÿ°°70Ø˜œFŸg>—üü7˜Ù¼+ÿyî~<pÑï
+0àÌ`Ž€™ÙÒ”þ)AþC±St8ÁÌ4k¥´öm€£|åÈÃ-]¾K’ËÌeºîÙö—WuÄ6»œó¿‡÷,Y‘hùÑå÷Ìùúì‹uˆ½áÄ=8…ü Á®7ø.ðGµæ"•ýÿ’Ÿ?®g€˜ÙÍ)ÙŽýÈ_ï¯f¬ÓÍìËª""Í;‰Ïp÷Ùî>Çãéq÷¿¸û»Ü½K%«Ì»Üý"¯NÎÝÿàîk7qý×p÷_ëRËUg¤íz DZ<0mìllN~Žú©ÀJòiyŽüu÷»;ÍlD¥VuYþì_å"–?Î6³%Zç5É_::‘èsû»üüƒª""Ò©IÀêî~Ÿ×f…»ÿÐÝ·©ãznëî?z}jqo;Mu,""Rkpƒ'ã^wÿ’»oïîVÃ:e‚e|)eÔõ
+þRŠ.ˆH§&ãÃ\ìBàfò·}>N~ æò—zƒÏL"‰g`+òw^lCþùIN}1p¬ºýEDDÞ˜t¹ûY5¬K£œ»Ÿ<˜JD= ""eCÉO“¼F‹oÊràãf¦[pE	€ˆHÄ$`ò—öhÑM¸üšäG"Q‘ˆ`fÏ’ŸñÃÀâZõeä'8ÚOÁ_DD¤¶Þ€uÜýü”ÈºûïÝ}ºö˜ˆˆH²‰À¶Á€Ã)üWºûNÚC"""õM¶t÷ß¸{o»ÿÚÝ·Ðil"0ÁÝZàÃjíßâîŸt÷ÉÚ’$Ý "R]2°.ðVà à@òQNÂ<àºàõ3{U¥-J DDÒ›lÌ"?³ßVÀ–äç˜L~æ¿IÁG{ÉÜï!?Kàò3><ffÏ©4EDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDÒ(õv÷uÈ?Zs``,ùGi.^ 4³>íJ‘æîcÝý0wÿ…»?æ•Ÿ;ÏÝp÷É*E‘šŽÁ=Üýs*‰7”Ëšî¾†JB‚ú0ÓÝ·RI$S˜;ºûOÝ}‘×fÀÝÿåîG¹û8•lÇÕ£ÍÜýzwï	þÝ¬¾«Áex»gÝýpÕ¨7$F»«$$¨_u÷/«$j+Ä}ÜýŸ^¯ºû÷Ý}#•tÇÔ§ûŠêÀÃî>¦ß3&Xv¡ûÚ üÖw÷Á`{úÝ}Õª×Êæxw?N%ñZy¬\¢íÔí¿ÕÝoQM¨®ðvp÷ë¼1Ýýwß@%ßÖujZ‰ýRÑçÞíîW¹ûÅî¾W™åí|æ*wwÑ{'•ø®i-^†ß.ÚžÅî>SµÜý[î~ºJâµòø­»ÿºC·}wÏ¯ªÑn­àúþˆ7^¿»ÿPãÚ¶neÜý¥ý¾ÄÝ×
+>sPpÐÖ‰™!Ëš¼7*çîÔá%!ßó’»gZ¸üÆ¹û+!ÛõŒ»¯«úåq÷u¤½6beðZ³·ÿ´‚ããTÕˆh…ö¡ EÑlÏ¹û{µGÚ²Ž}ºÄ>?7xÿâ÷NYÎÉ!Ÿ»8xïÜßñé/»•9fîq÷I^·îu÷{t”»¥ n|¹Ã¶½+HŠä.ÕŠÒ¶†»_èéóî>E{¨íÎ‡JÜ-²“»/yï³!ËùlÈç–Ëë½z¨ÕOî~…ãåîÞÝÁuk…»¯Ð1ææîsêÅÓ­ÜóUÅörl| ·ÅPX»— ¦´æ‡›ÙÃt ë›Ó€ÉÁk*0ô ƒÀbà1`ž™ymßÀBÞz¾D=œef-cë`Û£.ã 3»®…ëÄþÀ>ú3ûD½u—ƒÿ®kf¯vppð÷¢_bfÿìí¿Ø³è×w›Ùnj‚­ZP']GM«>w?¬M3õÍ‚ù¾´àæ·JÆÑëîÿq÷·J7°»_õrP™e<q—´A]¹4F}øzžËö+Øþ};ü¼~UH¸²C¶}¯2ÇÅžŠú¯ž{kr÷#Ú ì7s÷ÿNèKêPN½î~fÚF»»ûêîþ¹ Ñù€»ï1Ñùy™eþ<â¼»ßùÝ`Vo±:³qÌA¹9wÿp6fF}¬ƒÏí¥êJÖÝ7í€í¿¸Ìqq‘‚þþè?xknÅk9î¾…»ŸîîO5°¬–¸û—ÒpMØÝÇ‡\÷Ïû³’CË,÷Ðˆu&2`|ÕŸ3«L˜ßÖAçµïlû÷:øüþƒ2uâûm¾í[UH”G:zfÀ`ß¿ykëq÷-[ ¬3î~t0E3ÝÙìò
+¦Ž®v~ˆÉe–;¹`Rœ¸k‘cvµîÌYîîÛwÈ¹í’â»A:ðü>.˜\­”…­”øV±ýE8&þÚJÛ”I°pº€ó÷´ø~ž\ìîRZ	ÍÝß<üØ«É«´pŸ»¼‰ëPíèû[Ì¬§Ô›Á{·4xíÃ@µóÛOþÑ!3mnYâçNr$°v™÷×>Ø¦Á Jïðá7]t”~ïíåÔ–ódwÿkŠËì'Í¸(hÅÎ­b}¿aÙ_¯b¹sÝ}µ9vJ`¿?âîSÛüü¶²`{WvÒmoåpg„ºpG›nû51Ž‡«;­bœâí§'M³Ÿ¹ûöîþd”[SzOÜ}z0âŽˆ×þÝÝon‰,wâ¿=Æø‘;‚u˜Þ"ÇíÛÜï×{›>|ËÝ7
+ÙÞ;ì¿cŒº°K›mûAUuJÅx_0´ý,%e¼gp½µUü§™Á è)9ÄÝÏp÷»*Ü9¶ÌrŽ­0àç®à;ñœ^ÚÝÿžð~¿°\BÕfàÀK ~£ü¶¶;ãîwWq,Üïí>; »Ï
+ZÊíª¯Ù]›žŸynI–Ý¥i9 Ü}J0¢¿7d=_p÷‰!31x/ì6ÈC½Ågt÷Íë”¸»ÏsŸ
+ÙÎÿê à?-8Æ9oNk“mÿdÇBê'ÌÊÔP0ãÈBkçùÁWŽkbåÛ¸Žül}­æ}ÀÓ°"f¶ÂÌ® ÂnSÚ øZÈïÿ_ð^±ï™ÙfÖêSÂžH‚ƒ€œìîÿÓfç-"þ®]}28Æ9o~¼Õ7:Hò¿YÃ"¾Ý¶ccÜý,ï4©|×u÷çÛ üÞ]‡²ÙÝÝ/óüã¤‹ñwÜ}^È:ö»û&ŸÛÄÃg°œg|ƒ»¬ãei\"©ç%¥‘ró+´à¹îÊmü[‡´þ7¨pë_)¯¸ûú-¾í?JàXøaš·Ñª,˜·WÓ€g	¤Ä¶föh+Þxàz`6(»…ÀvIÍîî…Ýö§™Ùéÿþp lÆ®‹Íìˆà3‡‡|æ3»8â÷œZÔzè¶1³ù)8±œUç¯yÑÌÞÔ&Að	 x‚—'ÌlëÞ&#Û^ákzðýÿ›€Ýjõöw/ ‹‚×Âàµ¨ð•¶gs›<Œ­qQCÁùon[$ î>x(ä€hg_3³4°òý&^z¨ƒ?˜Ù‡*›Ï ?yë«fvFÄeÜ ìòÖÁ¿×‡¼w£™½%âò¿„Õ—ÏšYS–'þ'¨ÿ½ìW˜Ùamü»€•!`˜hf#)]ï±äçxØü½ûkö5ƒÓr+c.H$‚×sÁùc¨Áå÷wà„w™½½]º„NõÎssË÷ÃmX~#î>3¡òùP™ï9)â2v(qgÀÁ+lýwˆÚº.³~JÁñûžíóÛä|·Y™mœ‘æ¾·î”ì…ÎkBÙ½«ÛqH;{k<Ý/iÃa#ÅëP¾›¶Øí~qœ•Pu÷ÛJ|GÎÝ?q9¿Œ±î¿Œ¸ÌOùŸ0ê¶ UÖìcøÚíïmÛ$xg™m|GÚ»ùÝý;-|ÎøN£o+Î/OÔa[žlùy2Üý×Þ¹ö­sÙfÜý†6.¿g,«ÕÝýž2IÀ'#,cº»/°ÞËÝ}ˆ=7¥n«{ÀÝ×HÁñ;«L‚’¤W[y> wïZþï¬ÐŠþCð™Í<Å*³=ñêŸiÑ¬×§šTV'Õq»NJ[Ý°³	0‡ÚE´ª/™ÙêXñ¾ ü¨ÍËpº™-ŠQ&3€‚ë•ÅÖÞ_æšâŸ€
+_±?•Ç²Ìn¬ð™ñÀ±”¾¦z)ùëšÅ¿5³gQøAOÆ'ðU1³£Z ÐO¶f3
+^[ï¶7€aàyà™‚×cä¬>kf¹&oëÞÀå%Ž¥4Y
+nf×5¡Œ&OëÔé+3Ê=$Í	ÀoŽ}6p™S§Š·>ùY“Û¼g™Ùã1‚ÿ}Àêm^&ËêÁîyV½{¢^>if¿NQì…Á~+7‡Éù‘ð…IÁh’0¯Q#àÝ}sàï¤÷aFó€wE=GÔ¡|ŠïÜ©‡SÍì[-• ¸ûêÀKUdÅíän3Û­Nïà¨(ÃÌì¥ˆeòàëR·¾kf'×ùäöUÂ'Bª‡ÍÕ«äƒýväŸX˜fƒÀÓEIÁ3ÀcQ•˜eµ&ù©ýRVw ‡šÙ‚&ÿ5ƒýPïÇòàøXœ†BzÈqü6¯SÅ{K‡ÿÀ+H3Nn]@£®©>×Èà/1[|ùÀóvò³¸¦ÅÅÀÍ
+þÓ˜ÞÆÕÉ_Öl©€û€uø°†™-Møä|+°W”Ýµfö¶å¢K ÉÕ±R“ÕÃïÌ,5'8](Y.œœJs't;ø|3ÇHe1‡ÆMïü4°E&?²…³APyfšÙœ+Þ[k:¤ì>cfçÄ,L¦žÝìÓ ý|¬™ý¹*d',S~Iãwç„_¦ þÓà¯=ÐÌ®o…ƒäÃ.£öL¸loìrË&9/xn\7âq’ºÛ =ÞsÜ“°A«gªív`„íÝÛÝ6°Ž,q÷R´ý¿lÂ9ñ—iØö(c RÃÿ5k$yb&}qêåÖ¤4“éüØ9ìmàÓfö«‹ú605Âç"=ÌÌÎþ'X‡bÛW5i" FÞ{ü¸™½Øê•ÕÌFÌìi3ûpA™þÙÌþ|v¤…·÷V`_ Ï©xØ+e­ß½›ð©¸ì%ØNqÿ5ã\ÖqTnLpYïJõÄ|ÞÌ~!‰Øð8¯b'D™
+8øîÏ—x{Ï`ÝÙ²™4rúáÿ´aÝ}²Ê÷Z-	x"hì­¬ã×¬
+¾+M6îï¬*XIúÄÜMgŒü‡ü“¿þ”àò¦—øýWÍì'—qÐòûÏ¯b]D|z^°_¹îõòß	'­•\×†õ÷YòƒøŠ‘PMÛ0³§ë¼MÏ¦ô‘f\¾“úÀÝÇþ™£zŒ$´œ€u;¤ÌÎ5³þ—w%ùGë:-Æ“ 'üI€›ÙfvùÛ’Šíüm”éäGXêÖ½‘Žlàwå¨<X²ƒb–ü5Åžiånÿ2çûMêø3Òð<ŒÏ7á;ç§aÃ+õ t‘žGF¦A_BËé”Ë*À¹	Ÿç“ïª¼œüc{7³Ó#žà& g–XÏ/üÿË„ßApf°Œ(ëy:p|°Ž—“ïúlôA(ù»á~3[Ò¦õøÉˆ¿ku;Rß£ñÀ)Üîë:ä;ã% f6@å[©:É¢„–3¡CÊëwõ˜ÜÃÌî4³÷™Ùfg|Á—J´pÎ4³g–ÿ,ðÃÏm|1Æzþ1XÇ÷™ÙMh½>I~°Q#\ý§ëñÜˆ¿kuû6à;öIávŸK¾«Q²ÀÏ[¡ òg¼…	-ç‰(«^àô4¬ˆ»Oq÷C	¿6ÿ"ðƒß?x¯Ø×ÜýPwŸÒ
+;!h•¿½'œëÚ¸.wJÀ¾mòq‘‡ï¬—šÙÃ­’ ÌGF³¶—ZÖä'
+ig?2³W›ð'»û!î~†»ß,!ßö œ¯™Y_ÈI¡øZÈç'ËZâîwßqˆ»§öANÁmmŸ&?À±-!à% ­+˜¯·¦í“ÒGEÿ?’½[©”ÿ£•žqâî?Ñü?îî>7ár}WƒžÍÞ¯Öld=îî§»ûÁóÄ£¸½ÜÉÈÝ-øLÔg˜ß¬ÃôÏ“%é¦vÎdÝ}£mÞ°Í¶qVÏ[§´ºÝý«î>T‡mv÷ï-S#JÀÝjüè#*ÍìïA‹ÌÛ°¬N3³Þ¸«·§ »ý¶ž+ËÍÇ¼uä~wðÝ§ ·ë”ÆÞ€’¿›dÏÞum~ì?ÞÉÒOøå¡V¶o›~WÜž²ÇÇ¿“:=ËÚÛÌ¾ffÃ­– Ü¦Ø„OSk…;øùy±ÛÅ-@£Ÿ0Õ=Èã „>Sl‹`R)¸þ¸ÉuÛ·u$‚Oüê©´ÎíßÀ ¼28ÎS”E±_Ê÷÷]föNòwEœU´ï£z:øÛÌìfvW*·5bëòÓ™v²w˜ÙÕujÁî\HþA$­l0¨ð5òKÝý0à²*þtXËÌzJ,w2ù;?ª¹wù}fvyšw–»NàÇÖ°˜•äŸ’9ØÎ¿»_ÂëŸºÄÌo³í{–è³Ó]
+|aô¶Vwßø1¥ÎUl¾™mÒbå³E·6&/€žàõ4ù‡?=ÜÓ6•ã~ý¤Þƒ¼Ü}ª»ÿ<ø®Vur“êçxw(ä¡@QÆZf¹‡F¼¶W<–ã!wß"Ç¶×=³UîóuBö\¿õ½6Û¶7EÜ×O»û!e–s »?qY!Mu’Ÿ‹;¼œî)ÕJL°Ûi™™ý7ùY¯mÁ2º8£_ÌW±/ùyø¿ìAþÎJÞYå{£²Áw|÷ç}ƒuJ=3óàºç‘T7üurx²ÄÏí`ÿ
+ïgo6³”©K×ç¯oRyþ˜}–Êoêà€¯6¡¼÷r÷+[äN¥î¾YÊêëe×ý¹rÝ¢—qi›ã;ºûó1÷ý.rþÛ¯`›÷m³mûE™ý{}5£öÝ}swÿg™åþi©JòN ¶jb¹ot?.NiÙäÜýý)««–
+öQoKr÷­c.ãÀ69Î7p÷{b$~]rþ[·`»×i³m{4dß¾äîÇ'°ì÷”8fQTm­JÒ£EÔNLIùw÷ãÝý¾”•Ï÷SXO*1Žc'w_òÞgC–óÙÏ-–6Nã¡v	†î>1bÊev\áî+Úl›Ö*êeÌºû/“œé2¨Oß/““Kó|"òƒ~‚§bý¨ËèWiX	30³?˜ÙNÀnÀO€W›¼Z¾‘²ýõ_„?léWfváã+¦DüÝµÁ2ÂêÄvÁw·¼`Ä÷“¿–[Îuv.x’ö{ÀÞ¼~7ØÀÎfö_f¶"Éúdf_v¾ƒà;÷Tn­lqŒ»?ÙA­ÿž4Ïùîîwß'ÈØW4¸lþ¶‘îAy¼²®KÜ}­à3µxúÝ}fÈ²fï¶X*h5-)Ñmši³cþ¨¢r(4«ÃÎq÷Ûl›¾ëîÝý¨»Á1ú‰à;¿«¨ÚzæÈJ În¡ý2ÑÝv÷KÜ½¯ÎårMÔÇâ6¸¦•Xß“Š>÷nw¿ÊÝ/v÷½Ê,o¯à3W¹û»‹Þ;©ÄwMkÃc~ow5dºgë°sß·Üýô6Û¦›QgƒcuGEÔÖ«0ÌyÞîúÜ}½ÝGÜý0wÿ½»¿œp¹\Öinƒm/#ñp=æßzÃ.ú®ûÚø¸ŸQ4XìÏxî;ÞÝSNO¶.Ó-Ø.Îh£ýµ»ÞÝÿ^¢ë:ŠEî~BlëfÁ­K=Á¿›µÃw¥¤l'·¦z+Ô…:lÿî¾»"€´«á`8…”<ï½^¶1³¥mz"ÛØ9xÍÖ6 ÖFG²åp/ðà¯õžIZ¢ît“ŸãüGf6¯Ã¶}M 3[¬š ž Œ!ÿ  vœä½fve§U†à6¶)€›Ù2""J JŒ€{€vºŸó÷fö1UQP>	Ø›üýÀcÛ <nÞÖ*ó¸‹ˆˆT«æû>ÍìVà“D{ðJš=¦à/""J ¢'ç“¦øH‹–ÃÍÀ~Ü#""J â'!ÿHÑVš+;G~DóAf¶HÕADD¤Jî¾±»ßÒ÷ùÏu÷·h‰ˆˆ$—t»ûgJÌËÞlóÜýSî>V{JDD¤>‰Àjîþå”<FøNwÿh=¦…‘ðD <…íO%žÇ^/OºûÝ}[í‘×5üi^ÁT¢»ï öv ¦&´ø;Éêÿ‡™ÍÕ.IAP")ØØØØØ˜¼¦ðúüô +ÅÁëàÉàõ¨™½ ]*""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""‘X+¯¼»w“)ÀD è–}f6¤],""Ò¢	€»Oö v6^[ ëVøÓ±f6¬Ý¹œ>ì$TÔÜüØÌ®lÂ¶oÔ³­€IÁÛ½ÀsÀ\àvà:3{P5¦í‡5€Ã€÷37o½ <ü¸ÜÌ–ª´D’;ðÌÝ÷t÷3ÜývwöêLUiF.óï{z|§AÛ<ÙÝ¿èîU±ŽºûÜ}’jOÛÜýdw_¡,s÷¯»û•œHmÞAÐ6¡@²ŽJ5ZËßÓçÝuÜÞnwÿ¼»/N`=¹ûç‚ËQÒúÇÂúî~Wõà~wßH%(­ÄRrÐí|Hú¤?ÍÌ–i7W,ÿ€ýS¶Z×›ÙuØÖ™À…À	/ú~à(3›“‚ý¹°°0ÈÙ˜týä/oÜdf+;ü8xp°A•‹xØÃÌ^ÔYE¤üÁfî~”»?RÇVäjMØ®­Ý}¶»ÿ<h¾ÃÝ7qwKñ¾èIaÀŠ:lç{ë¼­+Üý=MÜ³Üý2w¨bÝ‚¿UÇõÛÊÝo­á’^9Ãî~‹»oYåºMp÷{X»Ý}¼Îð"¥¶Ýý¦:¾nÏÆî~Rp*e0¸nü×àzûñî¾s®!{J%¼ÇÕ)ð„¢c›°OKhû†Ýý´:­ã­(ÿ›«\·S\‡¯é,/­À|’Z8ø8©ó×=mf›×¹»ðÀÀ^5–åËÀ£À3AWíèÏóÌÌ°_<••ÓÌÚ¾÷—¿M´F€÷™ÙU:®Î>ðbÏ1³Ï$¼žÃØ#f6&æz­Ì#;q–›êî QðúA¶+ð`Fƒ¾ò:3;(ámX3úÇ'ô£X<’<jfJ "mÛÀ½äç‹h¤^`W3{¢ÎÇÕGßÕiñ1³ó[­žÅ­7î~ð›„Wã£fvžBŒtt\û>1hùmà¶ýÌÌ>›Àú¯|ˆüÀªL
+öÛp<Ìž n0³ùJ VÙ®nòsìÐ¤M¸ØÝÌFêtl­ìû©uL@gšÙ«mž \šðj\ffïWˆ‘4«kwœ»ÎŽlÂ¶=RÃzO%?ùÇÀ;€1)ÛocÈOL2³àw'Ô±%Øª>ÛÄà°ð?ÀOê´üOÖ1ø,ûÀ·Û¼žlS‡eÎÒá'ÛŒÀ¿8¸IÛ¶•™Í­b½.opoEö6³ÛÔðÚ6MžÖjòf,&=¸'áã+Cþºu½ï=ŸÌ0³\÷ ôðú¬Ié5³Éˆ¤X]º³ƒôÕMþ/VüO·`ð‡ü¥ yÝ§RüÖZÑIÛ²Á`còSoK<9t\L‰ùo`ï&n×55´æ¯´Ø~\`f‹UWqB›¯ËN\ÿÛ¼®¼Ô"ËIoøû-°[“·ëÚÿþ¶ÛO¨*¯R·¶NÑ*Ír÷m^æ\ÿ-Û¼Ê<Ö"ËIuÀw€£š¼MýÀ?j\Æ­-¶Õý¿ª·¦pJxyœmn\›×—¿Õa™Wè0”ŽI ÜýHàÿ¥`›.J`Ž[” ´´ÝS¸N{¶pPNjLÌHÖµšï¸‚üä=IYV§¤B$}	€»¯œ“’múuË¸üD.­B— V53…ë´UÂË[ÑÀuOê»îlÀºÞ÷Ìl	ùyJ’ò==„L:©à`”´„kî¾&n¹K	@ËZ?…ëô¦„—÷L×=©ïúùÞµzôŒ 7Sý€Ë÷$°wgë”VPóD@î~–¯~šàÜù· ¶À>$¿»¼nr¬S#€yI,$¸Ãfß4V3p÷ÃÈ?¸ÚdíyòÏ€Ð!(mßLöó¿)Ù–y$Óý_˜ ´‚¹f–UUî8÷É_#Ì:¡@ÍìEòãGªéý»ØÇÌtûŸtF@~²•uR²-§šÙP‚Ë»ÆZª•ºÿß¨§Ý×ÉÌV’ïò®·Í¬¯S*NÀ÷'? 9ÊÀÀeÀW=Íì9zÒ	€»¾˜’íx¸ áA/ð €–”ÆVØuXæ¿°Þÿî´Êcffö}`Sà£ä§‚üÀàÞàçË€Ÿæù3Ôa'­¦–1 Ÿ"=ƒ­¾œÄ\å!n!ý³ éÀð¤h»ØOß£~«þÚ©•(¸ø¼à%¢€ õß¢ÖÿùfV¯–P+L¤€7º#…ë”øì’Awõ¥u\çKÌìU'% …&ùÛšªñðù:.ÿæ”ï?žT5~ƒkS¸Nÿ©ÓrZÇuþ©ª’ˆ€bIÉú"YÿÊµ°^!ÿtÀ´zÑÌV¨¿a¿=D~\HZ<ffÖi[o®¯Ã¢¯¯öñÒ"Ò¦	@ðœõƒS°îçšÙ?ð=i¾PÝÿ¥ý>Eëò›:/ÿ3${ÇJøœªˆ€bï &4y½olà	*Íã ” ”öK`Q
+Öc1ÉÎOÖðX°½I&×©
+‰((öö&¯ó|à3nÐ÷¥¹@w ”Š}äŸNÙlßn)­·SIæVÃ€ÓTƒD” „yK×·x™-lp+{aJ÷Ÿz ÊûùÚšå^àÜ%<K€#ÈßºW­à¨zŽ«‘M Ü}m’ªYT+w›ÙÃnI:u¸…K	@CöÝðAûä¼ÂdõØFNÓlfwÔØz?ÅÌnQÍQfÇ&­gÐò¿±IßŸÆq ½À‹ªÂƒâSÀ±4vZçàH3kF‚öàª*þîJ’}$®ˆ´Y°}“‚ÿ{Íìº&–S[Es|òa»'W’ŸÒµIÀð3û{“¶5G¾×ã¦v;ù®ÿœj‹ˆ€R¶lðú-6³fOìrùKi’dë²7…u3Ñn{3ûð>êû  Àaföç&'<ýÀ{È?1°’‡€wuÒD¤º`F×í)ò×¼±Ù…ÜqpWÊö]’w Ü“ÂºyOöãUÀ.c\÷»4«å²­+ÈÏ×1§Bz›ý‰(ˆb£­×5À®Mº†ZJÚ.$Y6?NaÝ¬Ë:™Ù\òÏ|ÿù¦Z-Nv7³TMËlf€½KÔÝ;ý‚Ïˆˆ”çîË¼¾†Ý}vð°¡´mû8wßÖÝs÷/ºûÏÝýwÆÝG¼ñ¶Kxû¾ãéñ­íÓIîþw¤Šu|ØÝ?ïî“Zà¸çî)X÷ËÜ}5ÑD:›Å8‰ŒãüMLó€ã[ñ6¤ l6$‰¤ø5‹ägNÌÍl áíx7ð`W Ñ­—üe–7£ÝÝ·Þ
+ìE~¬ËFeÐ<O¾Ëüvàš`ö½Vª£™‚^•/hÀŸˆÄI ¦Kê°YàçÀWÍle»pÐ›±°9°YðïèkmÂ»…]“]~€…fv´ª¯ˆˆ4"­]‡®ÞkÜýÍ*]‘ô& ë'øt÷ƒUª"""éO Ö«1èç‚ÿ{ÜÝT¢"""Íg´}µ×çç—¿nÁ‘6L ^n ®HÙ½ü"""BÌ[úÜ}:°-°°0@þñ£½ä'UyÐÌ«XEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDêéÿ’iJØ¬ÆdE    IEND®B`‚{
+ "schema": 1,
+ "slots": {
+  "fx_blob": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_blob_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    40.0,
+    40.0
+   ],
+   "sourceSize": [
+    80,
+    80
+   ],
+   "nineSlice": null
+  },
+  "fx_confetti": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_confetti_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    16.0,
+    16.0
+   ],
+   "sourceSize": [
+    32,
+    32
+   ],
+   "nineSlice": null
+  },
+  "fx_cube": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_cube_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    24.0,
+    24.0
+   ],
+   "sourceSize": [
+    48,
+    48
+   ],
+   "nineSlice": null
+  },
+  "fx_dab": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_dab_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    36.0,
+    36.0
+   ],
+   "sourceSize": [
+    72,
+    72
+   ],
+   "nineSlice": null
+  },
+  "fx_disc": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_disc_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    24.0,
+    24.0
+   ],
+   "sourceSize": [
+    48,
+    48
+   ],
+   "nineSlice": null
+  },
+  "fx_drop": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_drop_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    28.0,
+    28.0
+   ],
+   "sourceSize": [
+    56,
+    56
+   ],
+   "nineSlice": null
+  },
+  "fx_ember": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_ember_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    16.0,
+    16.0
+   ],
+   "sourceSize": [
+    32,
+    32
+   ],
+   "nineSlice": null
+  },
+  "fx_flake": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_flake_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    32.0,
+    32.0
+   ],
+   "sourceSize": [
+    64,
+    64
+   ],
+   "nineSlice": null
+  },
+  "fx_glow": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_glow_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    64.0,
+    64.0
+   ],
+   "sourceSize": [
+    128,
+    128
+   ],
+   "nineSlice": null
+  },
+  "fx_leaf": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_leaf_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    28.0,
+    28.0
+   ],
+   "sourceSize": [
+    56,
+    56
+   ],
+   "nineSlice": null
+  },
+  "fx_petal": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_petal_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    24.0,
+    24.0
+   ],
+   "sourceSize": [
+    48,
+    48
+   ],
+   "nineSlice": null
+  },
+  "fx_puff": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_puff_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    48.0,
+    48.0
+   ],
+   "sourceSize": [
+    96,
+    96
+   ],
+   "nineSlice": null
+  },
+  "fx_ring": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_ring_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    48.0,
+    48.0
+   ],
+   "sourceSize": [
+    96,
+    96
+   ],
+   "nineSlice": null
+  },
+  "fx_scrap": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_scrap_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    28.0,
+    28.0
+   ],
+   "sourceSize": [
+    56,
+    56
+   ],
+   "nineSlice": null
+  },
+  "fx_shard": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_shard_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    32.0,
+    32.0
+   ],
+   "sourceSize": [
+    64,
+    64
+   ],
+   "nineSlice": null
+  },
+  "fx_smoke": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_smoke_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    64.0,
+    64.0
+   ],
+   "sourceSize": [
+    128,
+    128
+   ],
+   "nineSlice": null
+  },
+  "fx_spark": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_spark_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    32.0,
+    32.0
+   ],
+   "sourceSize": [
+    64,
+    64
+   ],
+   "nineSlice": null
+  },
+  "fx_star": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_star_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    32.0,
+    32.0
+   ],
+   "sourceSize": [
+    64,
+    64
+   ],
+   "nineSlice": null
+  },
+  "fx_streak": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_streak_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    64.0,
+    64.0
+   ],
+   "sourceSize": [
+    128,
+    128
+   ],
+   "nineSlice": null
+  },
+  "fx_strip": {
+   "group": "fx",
+   "frames": [
+    "fx/fx_strip_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    48.0,
+    48.0
+   ],
+   "sourceSize": [
+    96,
+    96
+   ],
+   "nineSlice": null
+  },
+  "style_ornament": {
+   "group": "ui",
+   "frames": [
+    "fx/style_ornament_0.png"
+   ],
+   "fps": 1,
+   "loop": false,
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "displaySize": [
+    96.0,
+    48.0
+   ],
+   "sourceSize": [
+    192,
+    96
+   ],
+   "nineSlice": null
+  }
+ }
+}

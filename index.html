@@ -94,18 +94,29 @@ var GAMES = [
   {id:"kopix", name:"Kopix", tag:"Slash, copy powers, beat the bosses", orient:"landscape", hot:1},
   {id:"vinevault", name:"Vine Vault", tag:"Swipe vines. Bounce higher.", orient:"portrait", hot:1},
   {id:"pipdash", name:"Pip Dash", tag:"Endless runner with skills", orient:"portrait"},
-  {id:"pipstampede", name:"Pip Stampede", tag:"Lead the herd, smash the gates", orient:"landscape", isNew:1, hot:1},
-  {id:"pipsoar", name:"Pip Soar", tag:"Fly up, dodge, Bloom Burst", orient:"portrait", isNew:1},
-  {id:"pipholdout", name:"Pip Holdout", tag:"Survive the Gloom horde to 10:00", orient:"portrait", isNew:1},
-  {id:"piphop", name:"Pip Hop", tag:"Hop lanes, outrun the rising Gloom", orient:"portrait", isNew:1},
-  {id:"pippatch", name:"Pip Patch", tag:"Plant pieces, bloom full rows", orient:"portrait", isNew:1},
+  {id:"pipstampede", name:"Pip Stampede", tag:"Lead the herd, smash the gates", orient:"landscape", hot:1},
+  {id:"pipsoar", name:"Pip Soar", tag:"Fly up, dodge, Bloom Burst", orient:"portrait"},
+  {id:"pipholdout", name:"Pip Holdout", tag:"Survive the Gloom horde to 10:00", orient:"portrait"},
+  {id:"piphop", name:"Pip Hop", tag:"Hop lanes, outrun the rising Gloom", orient:"portrait"},
+  {id:"pippatch", name:"Pip Patch", tag:"Plant pieces, bloom full rows", orient:"portrait"},
+  {id:"pipmatch", name:"Pip Match", tag:"Swap, cascade, fire big combos", orient:"portrait", isNew:1},
+  {id:"pippop", name:"Pip Pop", tag:"Aim, bank shots, pop the bubbles", orient:"portrait", isNew:1},
+  {id:"pipfling", name:"Pip Fling", tag:"Slingshot seed pods, topple towers", orient:"landscape", isNew:1},
+  {id:"pipmerge", name:"Pip Merge", tag:"Drop and merge up to the Great Bloom", orient:"portrait", isNew:1},
+  {id:"pipsort", name:"Pip Sort", tag:"Pour seeds until every jar matches", orient:"portrait", isNew:1},
+  {id:"pipstack", name:"Pip Stack", tag:"Time each drop, build higher", orient:"portrait", isNew:1},
+  {id:"pipbreaker", name:"Pip Breaker", tag:"Neon brick breaker", orient:"portrait", isNew:1},
+  {id:"pipcoil", name:"Pip Coil", tag:"Snake on 3D voxel islands", orient:"portrait", isNew:1},
+  {id:"piplink", name:"Pip Link", tag:"Connect pairs, fill every cell", orient:"portrait", isNew:1},
+  {id:"pipjigsaw", name:"Pip Jigsaw", tag:"Hand-painted jigsaw puzzles", orient:"portrait", isNew:1},
+  {id:"pipsprint", name:"Pip Sprint", tag:"Three-lane runner: jump, slide, glide", orient:"landscape", isNew:1},
   // {id:"flyingpans", name:"Beware the Pan Alien", tag:"Arcade shooter", orient:"landscape"},
   // {id:"elemental", name:"Elemental", tag:"Match the elements", orient:"portrait"},
   // {id:"fakrt", name:"Fakrt", tag:"Dodge and drive", orient:"portrait"},
   {id:"drawforyourlife", name:"Draw For Your Life", tag:"Draw your path, outrun the bosses", orient:"portrait"}
 ];
-var TOP = ["kopix","pipstampede","vinevault","pipholdout","pipsoar"];
-var FEATURED = ["pippatch","piphop","drawforyourlife","pipdash"];
+var TOP = ["kopix","pipmatch","vinevault","pippop","pipstampede"];
+var FEATURED = ["pipfling","pipmerge","pipsort","pipstack"];
 var ICON = {
   portrait:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="7" y="3" width="10" height="18" rx="2"/></svg>',
   landscape:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="7" width="18" height="10" rx="2"/></svg>',
